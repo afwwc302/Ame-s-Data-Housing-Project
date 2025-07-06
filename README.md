@@ -1,6 +1,6 @@
-# Project 2 - Ames Housing Data and Kaggle Challenge
+# Project 3 - Ames Housing Data and Kaggle Challenge
 
-Welcome to Project 2! It's time to start modeling.
+Welcome to Project 3! It's time to start modeling.
 
 **Primary Learning Objectives:**
 
@@ -25,8 +25,8 @@ As always, you will be submitting a technical report and a presentation. **You m
 Before you begin working on this project, please do the following:
 
 1. Sign up for an account on [Kaggle](https://www.kaggle.com/)
-2. **IMPORTANT**: Click the link [DSB-826 Ames Regression Challenge](https://www.kaggle.com/t/14b0cf61e3724cbcae85ceb69d6f81ba) to **join** the competition (otherwise you will not be able to make submissions!)
-3. Review the material on the [DSB-826 Ames Regression Challenge](https://www.kaggle.com/competitions/dsb-826-regression-challenge)
+2. **IMPORTANT**: Click the link [DSB-602 Ames Regression Challenge](https://www.kaggle.com/t/6340511ca47b432a92130464b27cc664) to **join** the competition (otherwise you will not be able to make submissions!)
+3. Review the material on the [DSB-602 Ames Regression Challenge](https://www.kaggle.com/competitions/dsb-602-regression-challenge)
 4. Review the [data description](http://jse.amstat.org/v19n3/decock/DataDocumentation.txt).
 
 ## The Modeling Process
@@ -48,13 +48,13 @@ Before you begin working on this project, please do the following:
 
 ## Submission
 
-Materials must be submitted by **12PM ET / 9AM PT, Friday, September 27**.
+Materials must be submitted by **9AM CT, Friday, July 18**.
 
 Your technical report will be hosted on Github Enterprise. Make sure it includes:
 
 - A README.md (that isn't this file)
 - Jupyter notebook(s) with your analysis and models (renamed to describe your project)
-- At least one successful prediction submission on [DSB-826 Regression Challenge](https://www.kaggle.com/competitions/dsb-826-regression-challenge) --  you should see your name in the "[Leaderboard](https://www.kaggle.com/competitions/dsb-826-regression-challenge/leaderboard)" tab.
+- At least one successful prediction submission on [DSB-602 Regression Challenge](https://www.kaggle.com/competitions/dsb-602-regression-challenge/) --  you should see your name in the "[Leaderboard](https://www.kaggle.com/competitions/dsb-602-regression-challenge/leaderboard)" tab.
 - Data files
 - Presentation slides
 - Any other necessary files (images, etc.)
